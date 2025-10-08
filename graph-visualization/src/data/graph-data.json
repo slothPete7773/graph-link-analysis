@@ -1,0 +1,441 @@
+{
+  "Nodes": [
+    {
+      "Id": 1,
+      "Labels": ["star"],
+      "Props": {
+        "_id": "star[sun]",
+        "name": "Sun",
+        "value": 1392700,
+        "type": "star"
+      }
+    },
+    {
+      "Id": 2,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[mercury]",
+        "name": "Mercury",
+        "value": 4879,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 3,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[venus]",
+        "name": "Venus",
+        "value": 12104,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 4,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[earth]",
+        "name": "Earth",
+        "value": 12742,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 5,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[mars]",
+        "name": "Mars",
+        "value": 6779,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 6,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[jupiter]",
+        "name": "Jupiter",
+        "value": 139820,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 7,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[saturn]",
+        "name": "Saturn",
+        "value": 116460,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 8,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[uranus]",
+        "name": "Uranus",
+        "value": 50724,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 9,
+      "Labels": ["planet"],
+      "Props": {
+        "_id": "planet[neptune]",
+        "name": "Neptune",
+        "value": 49244,
+        "type": "planet"
+      }
+    },
+    {
+      "Id": 10,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[moon]",
+        "name": "Moon",
+        "value": 3475,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 11,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[phobos]",
+        "name": "Phobos",
+        "value": 22.4,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 12,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[deimos]",
+        "name": "Deimos",
+        "value": 12.4,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 13,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[io]",
+        "name": "Io",
+        "value": 3643,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 14,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[europa]",
+        "name": "Europa",
+        "value": 3122,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 15,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[ganymede]",
+        "name": "Ganymede",
+        "value": 5268,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 16,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[callisto]",
+        "name": "Callisto",
+        "value": 4821,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 17,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[titan]",
+        "name": "Titan",
+        "value": 5150,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 18,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[rhea]",
+        "name": "Rhea",
+        "value": 1527,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 19,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[enceladus]",
+        "name": "Enceladus",
+        "value": 504,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 20,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[mimas]",
+        "name": "Mimas",
+        "value": 396,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 21,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[miranda]",
+        "name": "Miranda",
+        "value": 471,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 22,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[ariel]",
+        "name": "Ariel",
+        "value": 1158,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 23,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[umbriel]",
+        "name": "Umbriel",
+        "value": 1169,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 24,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[titania]",
+        "name": "Titania",
+        "value": 1578,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 25,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[oberon]",
+        "name": "Oberon",
+        "value": 1523,
+        "type": "moon"
+      }
+    },
+    {
+      "Id": 26,
+      "Labels": ["moon"],
+      "Props": {
+        "_id": "moon[triton]",
+        "name": "Triton",
+        "value": 2706,
+        "type": "moon"
+      }
+    }
+  ],
+  "Edges": [
+    {
+      "Id": 1001,
+      "StartId": 1,
+      "EndId": 2,
+      "Type": "orbits",
+      "Props": { "distance": 57.9 }
+    },
+    {
+      "Id": 1002,
+      "StartId": 1,
+      "EndId": 3,
+      "Type": "orbits",
+      "Props": { "distance": 108.2 }
+    },
+    {
+      "Id": 1003,
+      "StartId": 1,
+      "EndId": 4,
+      "Type": "orbits",
+      "Props": { "distance": 149.6 }
+    },
+    {
+      "Id": 1004,
+      "StartId": 1,
+      "EndId": 5,
+      "Type": "orbits",
+      "Props": { "distance": 227.9 }
+    },
+    {
+      "Id": 1005,
+      "StartId": 1,
+      "EndId": 6,
+      "Type": "orbits",
+      "Props": { "distance": 778.3 }
+    },
+    {
+      "Id": 1006,
+      "StartId": 1,
+      "EndId": 7,
+      "Type": "orbits",
+      "Props": { "distance": 1427 }
+    },
+    {
+      "Id": 1007,
+      "StartId": 1,
+      "EndId": 8,
+      "Type": "orbits",
+      "Props": { "distance": 2871 }
+    },
+    {
+      "Id": 1008,
+      "StartId": 1,
+      "EndId": 9,
+      "Type": "orbits",
+      "Props": { "distance": 4497 }
+    },
+    {
+      "Id": 1009,
+      "StartId": 4,
+      "EndId": 10,
+      "Type": "orbits",
+      "Props": { "distance": 0.384 }
+    },
+    {
+      "Id": 1010,
+      "StartId": 5,
+      "EndId": 11,
+      "Type": "orbits",
+      "Props": { "distance": 0.0000094 }
+    },
+    {
+      "Id": 1011,
+      "StartId": 5,
+      "EndId": 12,
+      "Type": "orbits",
+      "Props": { "distance": 0.0000235 }
+    },
+    {
+      "Id": 1012,
+      "StartId": 6,
+      "EndId": 13,
+      "Type": "orbits",
+      "Props": { "distance": 0.421 }
+    },
+    {
+      "Id": 1013,
+      "StartId": 6,
+      "EndId": 14,
+      "Type": "orbits",
+      "Props": { "distance": 0.671 }
+    },
+    {
+      "Id": 1014,
+      "StartId": 6,
+      "EndId": 15,
+      "Type": "orbits",
+      "Props": { "distance": 1.07 }
+    },
+    {
+      "Id": 1015,
+      "StartId": 6,
+      "EndId": 16,
+      "Type": "orbits",
+      "Props": { "distance": 1.88 }
+    },
+    {
+      "Id": 1016,
+      "StartId": 7,
+      "EndId": 17,
+      "Type": "orbits",
+      "Props": { "distance": 1.22 }
+    },
+    {
+      "Id": 1017,
+      "StartId": 7,
+      "EndId": 18,
+      "Type": "orbits",
+      "Props": { "distance": 0.527 }
+    },
+    {
+      "Id": 1018,
+      "StartId": 7,
+      "EndId": 19,
+      "Type": "orbits",
+      "Props": { "distance": 0.238 }
+    },
+    {
+      "Id": 1019,
+      "StartId": 7,
+      "EndId": 20,
+      "Type": "orbits",
+      "Props": { "distance": 0.185 }
+    },
+    {
+      "Id": 1020,
+      "StartId": 8,
+      "EndId": 21,
+      "Type": "orbits",
+      "Props": { "distance": 0.129 }
+    },
+    {
+      "Id": 1021,
+      "StartId": 8,
+      "EndId": 22,
+      "Type": "orbits",
+      "Props": { "distance": 0.191 }
+    },
+    {
+      "Id": 1022,
+      "StartId": 8,
+      "EndId": 23,
+      "Type": "orbits",
+      "Props": { "distance": 0.266 }
+    },
+    {
+      "Id": 1023,
+      "StartId": 8,
+      "EndId": 24,
+      "Type": "orbits",
+      "Props": { "distance": 0.436 }
+    },
+    {
+      "Id": 1024,
+      "StartId": 8,
+      "EndId": 25,
+      "Type": "orbits",
+      "Props": { "distance": 0.583 }
+    },
+    {
+      "Id": 1025,
+      "StartId": 9,
+      "EndId": 26,
+      "Type": "orbits",
+      "Props": { "distance": 0.355 }
+    }
+  ]
+}
